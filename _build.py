@@ -44,6 +44,8 @@ HEAD = """<!DOCTYPE html>
 <link rel="preconnect" href="https://images.unsplash.com">
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/app.css">
+<link rel="canonical" href="{canonical}">
+{jsonld}
 </head>
 <body>
 
@@ -136,7 +138,89 @@ rev_html = "\n".join(
       </figure>""".format(st=stars(s), q=q, who=w, when=d)
     for s, q, w, d in reviews)
 
+
+# ---- structured data (JSON-LD) -------------------------------------------------
+import html as _html
+
+SITE = "https://aryan-bot101.github.io/brew-moon-cafe/"
+
+def _t(v):
+    """HTML source text -> plain text for JSON."""
+    return _html.unescape(v).replace("\u00a0", " ").strip()
+
+def _hours(days, opens, closes):
+    return {"@type": "OpeningHoursSpecification", "dayOfWeek": days,
+            "opens": opens, "closes": closes}
+
+def biz_ld():
+    return {
+        "@context": "https://schema.org",
+        "@type": "CafeOrCoffeeShop",
+        "@id": SITE + "#cafe",
+        "name": "The Brew Moon Cafe",
+        "url": SITE,
+        "image": SITE + "img/exterior_night.jpg",
+        "description": "All-day kitchen and coffee bar in NRI Layout, Bengaluru. "
+                       "Breakfast served until close, alongside pizza, pasta, grills "
+                       "and coffee from Chikmagalur beans.",
+        "telephone": "+91-98867-06593",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "7th Main Road, 6th Cross, NRI Layout",
+            "addressLocality": "Bengaluru",
+            "addressRegion": "Karnataka",
+            "postalCode": "560016",
+            "addressCountry": "IN",
+        },
+        "geo": {"@type": "GeoCoordinates", "latitude": 13.0298845, "longitude": 77.678681},
+        "openingHoursSpecification": [
+            _hours(["Tuesday", "Wednesday"], "09:00", "22:00"),
+            _hours(["Thursday", "Friday", "Saturday", "Sunday"], "09:00", "22:30"),
+            _hours(["Monday"], "00:00", "00:00"),
+        ],
+        "servesCuisine": ["Continental", "Italian", "Breakfast", "Coffee"],
+        "priceRange": "\u20b9\u20b9",
+        "currenciesAccepted": "INR",
+        "acceptsReservations": False,
+        "hasMenu": {"@id": SITE + "menu.html#menu"},
+        "sameAs": ["https://maps.app.goo.gl/eADFqPiobjdbHvSBA"],
+    }
+
+def menu_ld():
+    sections = []
+    for name, note, items in MENU:
+        sections.append({
+            "@type": "MenuSection",
+            "name": _t(name),
+            "description": _t(note),
+            "hasMenuItem": [
+                {k: v for k, v in (
+                    ("@type", "MenuItem"),
+                    ("name", _t(n)),
+                    ("description", _t(d) or None),
+                    ("offers", {"@type": "Offer", "price": pr,
+                                "priceCurrency": "INR"}),
+                ) if v is not None}
+                for n, d, pr, _img in items
+            ],
+        })
+    return {
+        "@context": "https://schema.org",
+        "@type": "Menu",
+        "@id": SITE + "menu.html#menu",
+        "name": "The Brew Moon Cafe menu",
+        "inLanguage": "en",
+        "hasMenuSection": sections,
+    }
+
+def ld(obj):
+    return ('<script type="application/ld+json">\n'
+            + json.dumps(obj, indent=2, ensure_ascii=False)
+            + "\n</script>")
+
 index = HEAD.format(
+    canonical=SITE,
+    jsonld=ld(biz_ld()),
     title="The Brew Moon Cafe &mdash; NRI Layout, Bengaluru",
     desc="All-day kitchen and coffee bar in NRI Layout, Bengaluru. Breakfast until close, pasta, pizza and coffee roasted from Chikmagalur beans. Open till 10.",
     menuactive="") + """
@@ -398,6 +482,8 @@ def section(name, note, items):
   </section>""".format(name=name, note=('<p class="muted">%s</p>' % note) if note else "", cards=cards)
 
 menu = HEAD.format(
+    canonical=SITE + "menu.html",
+    jsonld=ld(menu_ld()),
     title="Menu &mdash; The Brew Moon Cafe",
     desc="The full menu at The Brew Moon Cafe, NRI Layout, Bengaluru: all-day breakfast, pizza, pasta, mains, burgers, coffee and dessert, with prices.",
     menuactive=' class="is-active"') + """

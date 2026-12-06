@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brew Moon Cafe &mdash; NRI Layout, Bengaluru</title>
+<meta name="description" content="All-day kitchen and coffee bar in NRI Layout, Bengaluru. Breakfast until close, pasta, pizza and coffee roasted from Chikmagalur beans. Open till 10.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="dial" aria-hidden="true"></div>
+
+<nav class="nav">
+  <a class="mark" href="index.html">Brew&nbsp;Moon</a>
+  <ul>
+    <li><a href="index.html#kitchen">Kitchen</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="index.html#beans">Beans</a></li>
+    <li><a href="index.html#room">The Room</a></li>
+    <li><a href="index.html#find">Find Us</a></li>
+  </ul>
+  <span class="nav__sp" aria-hidden="true"></span>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="hero__img">
+    <img src="img/exterior_night.jpg" alt="The Brew Moon Cafe at night, lit from inside" fetchpriority="high">
+  </div>
+  <div class="hero__inner wrap">
+    <div class="hero__row">
+      <div>
+        <p class="kicker">Pull up a chair.</p>
+        <h1 class="display">Brew<br><em>Moon</em></h1>
+      </div>
+      <div class="hero__meta">
+        <span class="status" id="status"><span class="dot"></span><span class="txt">Open now</span></span>
+        <p class="muted" style="margin:0;max-width:26ch;font-size:.95rem">
+          All-day kitchen &amp; coffee bar.<br>NRI Layout, Bengaluru.
+        </p>
+      </div>
+    </div>
+  </div>
+  <div class="hero__scroll">Scroll</div>
+</header>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Lasagna <i>&#10038;</i></span><span>Aglio e Olio <i>&#10038;</i></span><span>Peri Peri <i>&#10038;</i></span>
+    <span>Greek Frapp&eacute; <i>&#10038;</i></span><span>Brownie Sundae <i>&#10038;</i></span><span>Full English <i>&#10038;</i></span>
+    <span>Stroganoff <i>&#10038;</i></span><span>Cold Coffee <i>&#10038;</i></span>
+    <span>Lasagna <i>&#10038;</i></span><span>Aglio e Olio <i>&#10038;</i></span><span>Peri Peri <i>&#10038;</i></span>
+    <span>Greek Frapp&eacute; <i>&#10038;</i></span><span>Brownie Sundae <i>&#10038;</i></span><span>Full English <i>&#10038;</i></span>
+    <span>Stroganoff <i>&#10038;</i></span><span>Cold Coffee <i>&#10038;</i></span>
+  </div>
+</div>
+
+<!-- ============ KITCHEN ============ -->
+<section class="pad" id="kitchen">
+  <div class="wrap split">
+    <div class="r">
+      <p class="kicker">The kitchen</p>
+      <h2 class="display" style="margin:.3em 0">Breakfast<br>doesn't<br>end at 11.</h2>
+      <p class="lead">Eggs at nine. Lasagna at nine. The oven stays on until the last table leaves.</p>
+      <div class="rule"></div>
+      <p class="muted" style="font-size:.9rem;letter-spacing:.06em">Breakfast &middot; Pasta &middot; Pizza &middot; Grills &middot; Coffee</p>
+    </div>
+    <div class="frame frame--tall r d1">
+      <img src="img/display_case.jpg" alt="The bakes and dessert counter at The Brew Moon Cafe" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- ============ REEL (no prices) ============ -->
+<section id="reel" style="padding-bottom:clamp(60px,9vh,110px)">
+  <div class="wrap reel-head r">
+    <h2 class="display">The usual suspects</h2>
+    <div class="reel-actions">
+      <a class="cta cta--sm" href="menu.html">See the full menu</a>
+      <span class="reel-hint">Drag &rarr;</span>
+    </div>
+  </div>
+
+  <div class="reel">
+    <article class="reel__item">
+      <span class="reel__tag">Most ordered</span><img src="https://images.unsplash.com/photo-1659561158823-464b9ad7588b?w=1400&q=80&auto=format&fit=crop" alt="Chicken Lasagna" loading="lazy">
+      <div class="reel__cap"><h3>Chicken Lasagna</h3></div>
+    </article>
+    <article class="reel__item">
+      <img src="img/spaghetti.jpg" alt="Spaghetti Bolognese" loading="lazy">
+      <div class="reel__cap"><h3>Spaghetti<br>Bolognese</h3></div>
+    </article>
+    <article class="reel__item">
+      <span class="reel__tag">Popular</span><img src="img/fries.jpg" alt="Peri Peri Fries" loading="lazy">
+      <div class="reel__cap"><h3>Peri Peri Fries</h3></div>
+    </article>
+    <article class="reel__item">
+      <span class="reel__tag">Signature</span><img src="https://images.unsplash.com/photo-1677175183792-e6a9b8b14305?w=1400&q=80&auto=format&fit=crop" alt="Peri Peri Chicken Pizza" loading="lazy">
+      <div class="reel__cap"><h3>Peri Peri<br>Chicken Pizza</h3></div>
+    </article>
+    <article class="reel__item">
+      <span class="reel__tag">All day</span><img src="https://images.unsplash.com/photo-1712746785320-39b26539c1e2?w=1400&q=80&auto=format&fit=crop" alt="Herbivore's English Breakfast" loading="lazy">
+      <div class="reel__cap"><h3>Herbivore's<br>English Breakfast</h3></div>
+    </article>
+    <article class="reel__item">
+      <span class="reel__tag">Till close</span><img src="https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=900&q=80&auto=format&fit=crop" alt="Brownie Sundae" loading="lazy">
+      <div class="reel__cap"><h3>Brownie Sundae</h3></div>
+    </article>
+    <article class="reel__item">
+      <img src="https://images.unsplash.com/photo-1642647391072-6a2416f048e5?w=1400&q=80&auto=format&fit=crop" alt="Greek Frappe" loading="lazy">
+      <div class="reel__cap"><h3>Greek Frapp&eacute;</h3></div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ BAND ============ -->
+<div class="band">
+  <div class="wrap">
+    <div class="r"><b>4.3</b><span>442 Google reviews</span></div>
+    <div class="r d1"><b>9&mdash;10</b><span>Daily, Tue to Sun</span></div>
+    <div class="r d2"><b>In &amp; Out</b><span>Indoor and open-air seating</span></div>
+    <div class="r d3"><b>Free</b><span>Street parking</span></div>
+  </div>
+</div>
+
+<!-- ============ BEANS (valley background) ============ -->
+<section class="beans" id="beans">
+  <div class="beans__bg">
+    <img src="https://images.unsplash.com/photo-1723745390402-04eeda8b6444?w=2000&q=80&auto=format&fit=crop" alt="Coffee-growing valley in the Chikmagalur hills" loading="lazy">
+  </div>
+  <div class="wrap beans__in">
+    <p class="kicker r">The beans</p>
+    <h2 class="display r d1" style="margin:.2em 0 .4em">Four hours<br>west of here.</h2>
+    <p class="lead r d2" style="color:#E8E2D8">Arabica grown at 1,100 metres in the Chikmagalur hills, under shade, on estates small enough that the picking is still done by hand.</p>
+
+    <ol class="journey">
+      <li class="r"><span>01</span><h3>Picked ripe</h3><p>Only the red cherries, hand-sorted on the slope the morning they come off the tree.</p></li>
+      <li class="r d1"><span>02</span><h3>Washed &amp; dried</h3><p>Pulped at the estate, fermented overnight, then sun-dried on raised beds for a cleaner cup.</p></li>
+      <li class="r d2"><span>03</span><h3>Roasted small</h3><p>Ten-kilo lots, medium-dark, so the chocolate comes forward without burning off the fruit.</p></li>
+      <li class="r d3"><span>04</span><h3>Pulled here</h3><p>On our bar within a fortnight of the roast date. Never older. That is the whole secret.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="pad" style="background:var(--ink-2)" id="reviews">
+  <div class="wrap">
+    <div class="reviews-head r">
+      <div>
+        <p class="kicker">What people say</p>
+        <h2 class="display">4.3 out of 5</h2>
+      </div>
+      <p class="muted" style="margin:0;font-size:.9rem">Across 442 Google reviews &middot;
+        <a href="https://maps.app.goo.gl/eADFqPiobjdbHvSBA" target="_blank" rel="noopener">read them all</a></p>
+    </div>
+    <div class="reviews">
+      <figure class="rcard r">
+        <span class="rstars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote>Had a really pleasant dinner experience here. The caf&eacute; has a very calm, cozy and neatly maintained ambience that makes it perfect to relax and enjoy your meal.</blockquote>
+        <figcaption><b>Muniyaswamy Rajendran</b><span>Local Guide &middot; 7 months ago</span></figcaption>
+      </figure>
+      <figure class="rcard r">
+        <span class="rstars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+        <blockquote>We had a birthday celebration recently here and it was lovely. Staff is very polite and welcoming. Good food too. Ambience is so good and you will get amazing pictures.</blockquote>
+        <figcaption><b>Prakash Reddy</b><span>Local Guide &middot; 6 months ago</span></figcaption>
+      </figure>
+      <figure class="rcard r">
+        <span class="rstars" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;<i>&#9733;</i></span>
+        <blockquote>Brew Moon Cafe is a cozy little spot in NRI Layout that&rsquo;s perfect for a relaxed hangout. The cafe offers both indoor and outdoor seating.</blockquote>
+        <figcaption><b>Raj the Gunner</b><span>Local Guide &middot; 8 months ago</span></figcaption>
+      </figure>
+      <figure class="rcard r">
+        <span class="rstars" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;<i>&#9733;</i></span>
+        <blockquote>A good place with a very pleasant ambience and tasty food. However, the service definitely needs improvement.</blockquote>
+        <figcaption><b>Reena Kiruba</b><span>1 month ago</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ THE ROOM (real photos) ============ -->
+<section class="pad" id="room">
+  <div class="wrap">
+    <div class="split" style="align-items:end">
+      <div class="r">
+        <p class="kicker">The room</p>
+        <h2 class="display" style="margin:.3em 0">Quiet enough<br>to work.<br>Warm enough<br>to stay.</h2>
+        <p class="lead">Laptops welcome till four. Birthdays welcome after.</p>
+      </div>
+      <div class="frame frame--tall r d1">
+        <img src="img/interior_warm.jpg" alt="Warm interior of The Brew Moon Cafe" loading="lazy">
+      </div>
+    </div>
+
+    <div class="room-grid">
+      <div class="frame r"><img src="img/outdoor_night.jpg" alt="Open-air seating at night" loading="lazy"></div>
+      <div class="frame r d1"><img src="img/interior_pendant.jpg" alt="Pendant lighting over the tables" loading="lazy"></div>
+      <div class="frame r d2"><img src="img/window_night.jpg" alt="Window seating after dark" loading="lazy"></div>
+      <div class="frame r d3"><img src="img/counter.jpg" alt="The self-service counter" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CLOSER ============ -->
+<section class="closer" id="find">
+  <div class="closer__img">
+    <img src="img/interior_pendant.jpg" alt="The Brew Moon Cafe lit up after dark" loading="lazy">
+  </div>
+  <div class="closer__in">
+    <p class="kicker r">11th Main, 8th Cross &middot; NRI Layout</p>
+    <h2 class="display r d1" style="margin:.25em 0">Tonight?</h2>
+    <div class="r d2">
+      <a class="cta cta--solid" href="tel:+919886706593">Call 098867 06593</a>
+      <a class="cta" href="https://maps.app.goo.gl/eADFqPiobjdbHvSBA" target="_blank" rel="noopener">Directions</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap fgrid">
+    <div>
+      <p class="big">Brew Moon</p>
+      <p class="muted" style="max-width:30ch;font-size:.92rem">11th Main Road, 8th Cross,<br>NRI Layout, Bengaluru 560016</p>
+    </div>
+    <div>
+      <h4>Hours</h4>
+      <ul class="muted">
+        <li>Tue — Wed · 9 – 10</li>
+        <li>Thu — Sat · 9 – 10:30</li>
+        <li>Sunday · 9 – 10</li>
+        <li>Monday · Closed</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Reach</h4>
+      <ul>
+        <li><a href="tel:+919886706593">098867 06593</a></li>
+        <li><a href="https://maps.app.goo.gl/eADFqPiobjdbHvSBA" target="_blank" rel="noopener">Google Maps</a></li>
+        <li><a href="menu.html">Full menu</a></li>
+        <li class="muted">Dine-in · Takeaway · Delivery</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap fbot">
+    <span>&copy; <span id="yr">2026</span> The Brew Moon Cafe</span>
+    <span>Student project</span>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>

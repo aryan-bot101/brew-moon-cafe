@@ -3,7 +3,7 @@
 A website for The Brew Moon Cafe — an all-day kitchen and coffee bar at
 7th Main Road, 6th Cross, NRI Layout, Bengaluru 560016.
 
-**Live site:** _(GitHub Pages link)_
+**Live site:** <https://aryan-bot101.github.io/brew-moon-cafe/>
 
 ## About the build
 
